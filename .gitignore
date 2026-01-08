@@ -25,9 +25,13 @@ wheels/
 *.egg
 
 # Virtual environments
+.venv/
 venv/
 ENV/
 env/
+
+# AgentCore build artifacts
+.bedrock_agentcore/
 
 # IDE
 .vscode/
@@ -39,3 +43,6 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# Lock files (optional - you may want to keep uv.lock)
+# uv.lock

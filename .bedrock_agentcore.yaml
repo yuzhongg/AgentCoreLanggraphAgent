@@ -9,14 +9,14 @@ agents:
     container_runtime: null
     source_path: /Volumes/workplace/agentcore-runtime-quickstart/AgentCoreLanggraphAgent/src
     aws:
-      execution_role: null
-      execution_role_auto_create: true
-      account: null
-      region: null
+      execution_role: arn:aws:iam::417454551259:role/AmazonBedrockAgentCoreSDKRuntime-us-west-2-a4b265dec5
+      execution_role_auto_create: false
+      account: '417454551259'
+      region: us-west-2
       ecr_repository: null
       ecr_auto_create: false
-      s3_path: null
-      s3_auto_create: true
+      s3_path: s3://bedrock-agentcore-codebuild-sources-417454551259-us-west-2
+      s3_auto_create: false
       network_configuration:
         network_mode: PUBLIC
         network_mode_config: null
@@ -28,9 +28,9 @@ agents:
         idle_runtime_session_timeout: null
         max_lifetime: null
     bedrock_agentcore:
-      agent_id: null
-      agent_arn: null
-      agent_session_id: null
+      agent_id: AgentCoreLanggraphAgent_Agent-i8bMoxGfui
+      agent_arn: arn:aws:bedrock-agentcore:us-west-2:417454551259:runtime/AgentCoreLanggraphAgent_Agent-i8bMoxGfui
+      agent_session_id: a1a02f17-0c47-4cc6-975e-080bb44f205c
     codebuild:
       project_name: null
       execution_role: null
